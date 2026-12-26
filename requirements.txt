@@ -1,0 +1,12 @@
+feedparser
+requests
+beautifulsoup4
+APScheduler>=3.10,<4.0
+python-dotenv
+PyMuPDF
+qdrant-client[fastembed]
+sentence-transformers
+numpy
+fastapi
+uvicorn
+streamlit

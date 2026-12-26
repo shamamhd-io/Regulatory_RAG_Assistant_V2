@@ -1,0 +1,48 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Secrets and environment variables
+.env
+.env.*
+!.env.example
+
+# macOS
+.DS_Store
+.AppleDouble
+
+# IDEs
+.vscode/
+.idea/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+
+# Local databases and backups
+*.db
+*.db-journal
+*.sqlite
+*.sqlite3
+*.sql
+
+# Generated regulatory data
+data/raw/
+data/processed/
+data/qdrant_storage/
+data/hf_cache/
+
+# Model caches
+.cache/
+huggingface_cache/
+
+# Python packaging
+build/
+dist/
+*.egg-info/

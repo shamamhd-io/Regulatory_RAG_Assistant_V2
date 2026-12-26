@@ -1,0 +1,42 @@
+{
+    "evaluated_at": "2026-12-26T04:42:41.514753+00:00",
+    "model": "llama3.2:3b",
+    "evaluation_cases": 3,
+    "averages": {
+        "faithfulness": 0.7428571428571429,
+        "context_precision": 0.9999999999611111,
+        "context_recall": 0.5740740740740741
+    },
+    "results": [
+        {
+            "id": "RBI_AI_GOVERNANCE",
+            "question": "What are the Board's and senior management's responsibilities under RBI's 2026 AI guidance?",
+            "answer": "Based on the retrieved evidence, the Board's and senior management's responsibilities under RBI's 2026 AI guidance can be identified as follows:\n\n1. The Board should have an adequate understanding of the opportunities, limitations, and pose informed questions regarding significant AI initiatives (Page 12, [S1]).\n2. The Board should facilitate appropriate AI skilling at the Board level (Page 12, [S1]).\n3. Senior management plays a key role in translating the Entity's AI strategy into appropriate actions and implementation arrangements (Page 30, [S1]).\n4. Senior management should facilitate collaboration across business, technology, data, risk, compliance, information security, and other relevant functions (Page 30, [S1]).\n5. Entities should establish appropriate policy and controls for employee use of AI tools, including the purposes for which such tools can be used and where additional safeguards are appropriate (Page 31, [S1]).\n6. Entities should assign responsibility to a senior functionary or management committee, with commensurate ownership and authority, to facilitate coordination of AI-related activities and maintain consistency across the organization (Page 32, [S1]).\n7. The Board should consider adopting a three-lines approach to delineate responsibilities for responsible AI adoption and use, comprising:\n   i. First line – AI Ownership: Business, technology, and operational functions are responsible for ownership of AI use cases and managing the associated outcomes throughout the AI lifecycle (Page 33, [S1]).\n   ii. Second line – AI Oversight: Risk management, compliance, and other designated oversight functions are responsible for establishing the risk management frameworks and policies governing AI adoption and use (Page 33, [S1]).",
+            "reference": "The Board should provide strategic direction and oversight for AI adoption, approve the AI strategy and policy, ensure appropriate resource allocation, understand significant AI opportunities and limitations, and receive suitable AI skilling. Senior management should translate the strategy into implementation and facilitate coordination across business, technology, data, risk, compliance and information security functions.",
+            "retrieved_context_count": 3,
+            "faithfulness": 1.0,
+            "context_precision": 0.9999999999666667,
+            "context_recall": 0.2222222222222222
+        },
+        {
+            "id": "SEBI_BCP_DR",
+            "question": "What DR-drill requirements apply to stock exchanges and clearing corporations under the December 2026 SEBI circular?",
+            "answer": "Based on the retrieved evidence, the DR-drill requirements for stock exchanges and clearing corporations under the December 2026 SEBI circular are not explicitly stated. The circular focuses on strengthening Business Continuity Plan (BCP) and Disaster Recovery (DR) of Market Infrastructure Institutions (MIIs), but it does not provide specific DR-drill requirements for stock exchanges and clearing corporations.\n\nThe relevant paragraphs from the circular are:\n\n* Para 3 and 4 of the Circular, which stipulate shortening the time for DR drills.\n* Para 5 of the Circular, which emphasizes strengthening operational resilience at primary sites/primary data centers (PDCs) of MIIs.\n* Para 6 and 7 of the Circular, which highlights strengthening trade data recovery for stock exchanges in case of disruption.\n\nHowever, there is no explicit mention of DR-drill requirements for stock exchanges and clearing corporations.\n\nInsufficient evidence in the retrieved documents.",
+            "reference": "The framework requires intraday operations to be switched from the Primary Site to the Disaster Recovery Site during the prescribed non-working-day drill. Testing should cover exhaustive scenarios based on system architecture and business operations, with scenarios tested across drills. Market operations should continue for at least four hours, including the switch to the DRS within the prescribed RTO and RPO. Market-operation scenarios should be tested using simulated real-life load and participation, under an SOP guided by SCOT.",
+            "retrieved_context_count": 3,
+            "faithfulness": 0.42857142857142855,
+            "context_precision": 0.99999999995,
+            "context_recall": 0.5
+        },
+        {
+            "id": "SEBI_ACCREDITED_INVESTORS",
+            "question": "How long is manager-led accreditation valid, and when is fresh accreditation required?",
+            "answer": "According to the retrieved evidence, the validity period of manager-led accreditation is three years from the date of accreditation.\n\nThe specific claim is: \"The Manager shall inform the investor of the date of accreditation and the validity period.\" [3.4]\n\nThe relevant section states: \"Validity of accreditation 4.1. Accreditation determined by a Manager shall be valid for a period of three years from the date of accreditation.\" [4.1]\n\nTherefore, the validity period of manager-led accreditation is three years.\n\nRegarding fresh accreditation, the evidence states that when an investor furnishes a valid certificate of accreditation from a recognised Accreditation Agency, the Manager shall rely on it and shall not conduct fresh determination during its validity.\n\nThe specific claim is: \"When an investor furnishes a valid certificate of accreditation from a recognised Accreditation Agency, the Manager shall rely on it and shall not conduct fresh determination during its validity.\" [4]\n\nThere is no explicit information on when fresh accreditation is required.",
+            "reference": "Manager-led accreditation is valid for three years from the date of accreditation. Fresh determination is required when an investor is onboarded by a manager that is not in the same group as the manager that made the earlier determination. An investor accredited at onboarding remains accredited for the remaining life of that scheme.",
+            "retrieved_context_count": 3,
+            "faithfulness": 0.8,
+            "context_precision": 0.9999999999666667,
+            "context_recall": 1.0
+        }
+    ]
+}
